@@ -4,19 +4,16 @@ Conversor **100% offline** para transformar texturas `.astc` em imagens `.png` d
 
 O projeto foi feito para ser simples, leve e funcionar localmente, sem enviar os arquivos selecionados para nenhum servidor.
 
-## ✨ Recursos
+## Recursos
 
-- 🖼️ Conversão de ASTC para PNG
-- ⚡ Decodificação local
-- 🔒 **100% offline**
-- 🚫 Nenhum upload de arquivos
-- 📊 Barra de progresso durante a decodificação
-- 📐 Detecta automaticamente a resolução e o bloco ASTC pelo cabeçalho
-- 🧩 Suporte a texturas ASTC 2D
-- 📱 Pode ser usado em dispositivos móveis
-- 🌐 Não depende de CDN ou serviço externo
+-  Conversão de ASTC para PNG
+-  Decodificação local
+-  **100% offline**
+-  Barra de progresso durante a decodificação
+-  Suporte a texturas ASTC 2D
+-  Pode ser usado em dispositivos móveis
 
-## 📁 Estrutura
+## Estrutura
 
 ```text
 ASTC-PNG/
@@ -29,7 +26,7 @@ ASTC-PNG/
     └── worker.js
 ```
 
-## 🚀 Como usar
+## Como usar
 
 1. Baixe ou clone este repositório.
 2. Abra `index.html` em um navegador.
@@ -42,25 +39,25 @@ Não é necessário instalar Node.js ou outra dependência para utilizar o conve
 
 > Dependendo das políticas de segurança do navegador, abrir arquivos HTML diretamente pelo sistema pode apresentar limitações. Se isso acontecer, use um servidor local simples.
 
-## 🔐 Privacidade
+## Privacidade
 
 O conversor foi desenvolvido para funcionar localmente no dispositivo.
 
 Os arquivos `.astc` selecionados não são enviados para a internet pelo projeto. A conversão acontece no próprio navegador.
 
-## ⚠️ Limitações
+## Limitações
 
 Atualmente o conversor é destinado a **texturas ASTC 2D**.
 
 O formato ASTC possui diferentes tamanhos de bloco. O conversor lê as informações do cabeçalho do arquivo e utiliza esses valores durante a decodificação.
 
-## 📜 Licença
+## Licença
 
 O código original desenvolvido para este projeto é disponibilizado sob a **MIT License**. Consulte o arquivo [`LICENSE`](LICENSE).
 
 O projeto também contém código de terceiros. Os respectivos créditos e condições de licença devem ser preservados. Consulte [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
 
-## 🙏 Créditos
+## créditos
 
 O decoder ASTC presente em `decoder/astc.js` mantém a referência à implementação original:
 
@@ -75,7 +72,7 @@ https://github.com/Ishotihadus/mikunyan
 
 Para os avisos e o texto da licença de terceiros, consulte [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
 
-## 🛠️ Objetivo
+## Objetivo
 
 Este projeto nasceu da necessidade de visualizar e converter texturas ASTC de maneira simples, local e acessível, especialmente em dispositivos onde ferramentas tradicionais podem ser difíceis de utilizar.
 
